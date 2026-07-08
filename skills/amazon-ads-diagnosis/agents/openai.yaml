@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon Ads Diagnosis"
+  short_description: "Diagnose Amazon US ad delivery, traffic, conversion, and ACOS issues."
+  default_prompt: "Use $amazon-ads-diagnosis to diagnose my Amazon US advertising issue step by step from screenshots, campaign metrics, or reports."
+policy:
+  allow_implicit_invocation: true
+
